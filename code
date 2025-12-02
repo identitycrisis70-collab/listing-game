@@ -1,0 +1,22 @@
+def display_slots(slots):
+    print("\nCurrent Slots:")
+    for i, item in enumerate(slots, 1):
+        print(f"Slot {i}: {item if item else '[Empty]'}")
+    print()
+
+def main():
+    slots = [None] * 6  # Six empty slots
+
+    print("Welcome to the Listing Game!")
+    print("You have six slots. Once you enter an item, you can't change it.")
+
+    for i in range(6):
+        display_slots(slots)
+        item = input(f"Enter an item for slot {i + 1}: ")
+        slots[i] = item
+
+    display_slots(slots)
+    print("Game over! Here are your final slots:")
+
+if __name__ == "__main__":
+    main()
